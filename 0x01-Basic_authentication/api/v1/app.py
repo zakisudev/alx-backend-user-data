@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """ Route module for the API """
+import utils.session
 from os import getenv
 import os
 from api.v1.views import app_views
