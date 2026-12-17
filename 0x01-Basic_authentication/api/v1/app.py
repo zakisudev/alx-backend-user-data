@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
 """ Route module for the API """
+import utils.clients
+import utils.http_session
+import utils.transport
 import utils.session
 from os import getenv
 import os
